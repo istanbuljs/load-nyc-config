@@ -19,7 +19,8 @@ const standardConfigFiles = [
 	'.nycrc.yaml',
 	'nyc.config.js',
 	'nyc.config.cjs',
-	'nyc.config.mjs'
+	'nyc.config.mjs',
+	'.nyc.config.js'
 ];
 
 function camelcasedConfig(config) {

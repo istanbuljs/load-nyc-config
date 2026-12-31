@@ -27,6 +27,7 @@ test('nycrc-yml', basicTest);
 test('nycrc-yaml', basicTest);
 test('nyc-config-cjs', basicTest);
 test('nyc-config-js', basicTest);
+test('dot-nyc-config-js', basicTest);
 test('nyc-config-async', basicTest);
 test('array-field-fixup', basicTest);
 test('camel-decamel', basicTest);
