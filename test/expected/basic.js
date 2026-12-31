@@ -14,6 +14,10 @@ export default {
 			excludeNodeModules: false,
 			skipFull: true
 		},
+		'dot-nyc-config-js': {
+			all: false,
+			cwd: 'package-root:;test/fixtures/dot-nyc-config-js'
+		},
 		extends: {
 			all: false,
 			cwd: 'package-root:;test/fixtures/extends'
